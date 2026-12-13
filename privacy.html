@@ -32,9 +32,10 @@ stream. This policy explains what it accesses and where that information goes.</
 <p>When you sign in, StreamCube asks Google for one permission: <b>read-only access to your YouTube account</b>
 (the <code>youtube.readonly</code> scope). With it, the cube reads:</p>
 <ul>
-  <li>whether one of your broadcasts is live or in preview, and when it started;</li>
+  <li>whether one of your broadcasts is live or in preview, its title, and when it started;</li>
   <li>that stream's health status, YouTube's configuration warnings, and its resolution and frame rate;</li>
   <li>the broadcast's current viewer count, like count and view count;</li>
+  <li>the broadcast's thumbnail image (YouTube's periodic still frame of the live video), from YouTube's image server;</li>
   <li>your channel's name, which is shown on the cube's own settings page.</li>
 </ul>
 <p>StreamCube can't upload, change, delete or post anything on your channel, and it doesn't read your
@@ -45,7 +46,7 @@ comments, messages, subscribers, uploads or any other Google data.</p>
   <li>The cube talks <b>directly to Google's servers</b> over an encrypted connection. There is no StreamCube
       server, account, analytics or advertising, and nothing is sent to the developer or to anyone else.</li>
   <li>The figures are shown on the cube's screen and kept only in its memory, which is cleared whenever it restarts.</li>
-  <li>The cube stores on its own flash memory: the sign-in token Google issues, your channel's name, your WiFi
+  <li>The cube stores on its own flash memory: the sign-in token Google issues, your channel's name, the latest thumbnail image of your live stream, your WiFi
       settings, and the app's client ID and secret that you entered. These never leave the cube except to sign in
       to Google.</li>
   <li>The cube's settings page is only reachable on your own network, and you can protect it with a password.</li>
