@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StreamCube</title>
+<link rel="icon" href="logo.png">
+<style>
+  :root{--bg:#0f1316;--card:#171d21;--fg:#e8edf0;--muted:#94a2ab;--line:#2a343b;--accent:#38c172}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+  header{display:flex;gap:20px;align-items:center;margin-bottom:28px}
+  header img{width:96px;height:96px;border-radius:22px}
+  h1{margin:0;font-size:2.2rem}
+  .tag{margin:4px 0 0;color:var(--muted)}
+  h2{font-size:1.2rem;margin:32px 0 8px}
+  p,li{color:#cfd8dd}
+  ul{padding-left:22px}
+  .frames{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .sw{width:40px;height:18px;border-radius:4px}
+  a{color:var(--accent)}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="logo.png" alt="StreamCube logo: a desk cube showing a green frame and a rising line">
+  <div>
+    <h1>StreamCube</h1>
+    <p class="tag">Your YouTube live stream's health, at a glance, on a small desk cube.</p>
+  </div>
+</header>
+
+<p>StreamCube is hobby firmware for a small 240×240 desk display, the "Smart Weather Clock" cube. While you
+stream, it shows whether YouTube is receiving your stream well, how many people are watching, and any warnings
+YouTube reports, such as a bitrate that's too low. It finds your live stream by itself: the only setup is
+your WiFi and one sign-in with your Google account.</p>
+
+<h2>What the frame colour means</h2>
+<div class="frames">
+  <div class="sw" style="background:#16c25a"></div><div>Live, and YouTube reports no problems</div>
+  <div class="sw" style="background:#ffc400"></div><div>Live, with warnings</div>
+  <div class="sw" style="background:#ff2a2a"></div><div>Live, with errors, or flashing when YouTube stops receiving your stream</div>
+  <div class="sw" style="background:#2f7bff"></div><div>Preview: the stream reaches YouTube but isn't public yet</div>
+  <div class="sw" style="background:repeating-linear-gradient(90deg,#777 0 8px,transparent 8px 13px)"></div><div>The cube can't reach YouTube right now</div>
+</div>
+
+<h2>What it reads from YouTube</h2>
+<p>StreamCube asks Google only for <b>read-only</b> access to YouTube. It reads which of your broadcasts is live,
+that stream's health status and YouTube's configuration warnings, its resolution, and the live viewer, like and
+view counts, plus your channel's name. It can't upload, edit, delete or post anything.
+See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Who it's for</h2>
+<p>StreamCube is a personal, non-commercial project. Each cube signs in with its owner's own Google account and
+talks to YouTube directly; there is no StreamCube server or account.</p>
+
+<footer>
+  StreamCube is not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube is a trademark of Google LLC.
+  · <a href="privacy.html">Privacy policy</a> · <a href="https://github.com/vortecguy">Contact on GitHub</a>
+</footer>
+</main>
+</body>
+</html>
