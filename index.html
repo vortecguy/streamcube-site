@@ -20,6 +20,10 @@
   .frames{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
   .sw{width:40px;height:18px;border-radius:4px}
   a{color:var(--accent)}
+  .shot{text-align:center;margin:28px 0}
+  .shot img{max-width:100%;height:auto}
+  .shot .hero{width:320px;border-radius:14px;border:8px solid #23292e}
+  .shot figcaption{color:var(--muted);font-size:.85rem;margin-top:8px}
   footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 </style>
 </head>
@@ -38,6 +42,10 @@ stream, it shows whether YouTube is receiving your stream well, how many people 
 YouTube reports, such as a bitrate that's too low. It finds your live stream by itself: the only setup is
 your WiFi and one sign-in with your Google account.</p>
 
+<figure class="shot">
+  <img class="hero" src="cube-live.png" width="320" height="320" alt="StreamCube's live screen: a green health frame, LIVE 1:42:13, the stream title, 1,284 viewers up 39, a viewer graph, the stream's live frame, 412 likes, 9.8K views and 1080p60">
+</figure>
+
 <h2>What the frame colour means</h2>
 <div class="frames">
   <div class="sw" style="background:#16c25a"></div><div>Live, and YouTube reports no problems</div>
@@ -46,6 +54,11 @@ your WiFi and one sign-in with your Google account.</p>
   <div class="sw" style="background:#2f7bff"></div><div>Preview: the stream reaches YouTube but isn't public yet</div>
   <div class="sw" style="background:repeating-linear-gradient(90deg,#777 0 8px,transparent 8px 13px)"></div><div>The cube can't reach YouTube right now</div>
 </div>
+
+<figure class="shot">
+  <img src="cube-screens.png" width="1098" height="300" alt="Four StreamCube screens: live and healthy, live with a bitrate-low warning, not live, and sign-in by QR code">
+  <figcaption>Screens drawn by the firmware itself, with sample data.</figcaption>
+</figure>
 
 <h2>What it reads from YouTube</h2>
 <p>StreamCube asks Google only for <b>read-only</b> access to YouTube. It reads which of your broadcasts is live,
