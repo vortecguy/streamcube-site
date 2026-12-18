@@ -1,0 +1,8 @@
+{
+  "version": "0.1.7",
+  "esp8266": {
+    "file": "streamcube-0.1.7.bin.gz",
+    "size": 468410,
+    "sha256": "bf6f77508943cae72dcc38ac828e809d53d1b7402b616a17e08e7b5c8b43ee5d"
+  }
+}
